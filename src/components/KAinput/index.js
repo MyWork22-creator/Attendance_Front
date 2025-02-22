@@ -28,6 +28,15 @@ const KAinput = {
         fontWeight:{fontWeight:"lighter"},
         },
     },
+    select:{
+     
+      width:"100%",
+      height:"100px",
+      bgcolor:"#D9D9D9",
+      justifyContent:"start",
+      alignItems:"start",
+     
+    },
     file:{
       marginBottom: 3,
       width: 150,

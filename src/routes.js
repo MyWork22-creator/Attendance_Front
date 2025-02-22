@@ -1,7 +1,7 @@
 import { lazy } from "react";
 
 const Dashboard = lazy(() => import("./layouts/Dashboard"));
-const Home = lazy(() => import("./pages/Home"));
+
 const EmployeeDB = lazy(() => import("./pages/EmployeeDB"));
 const DepartmentDB = lazy(()=> import("./pages/DepartmentDB"));
 const PositionDB = lazy(()=> import("./pages/PositionDB"));
@@ -10,6 +10,9 @@ const AttendaceDB = lazy(() => import("./pages/AttedanceDB"));
 const AttendanceRequestDB = lazy(() => import("./pages/AttendanceRequestDB"));
 const AttendaceActiveDB = lazy(() => import("./pages/AttendanceActiveDB"));
 const LateErlyDB = lazy(() => import("./pages/LateErlyDB"));
+const LeaveTypeDB = lazy(() => import("./pages/LeaveDB/LeaveTypeDB"));
+const LeaveAssDB = lazy(() => import("./pages/LeaveDB/LeaveAssDB"));
+const LeaveRequestDB = lazy(() => import("./pages/LeaveDB/LeaveReqDB"));
 const routes = [
   {
     type: "collapse",
@@ -121,70 +124,37 @@ const routes = [
 
     ]
   },
-  // {
-  //   type: "collapse",
-  //   name: "ATTENDANCE",
-  //   key: "attendace",
-  //   icon: "mingcute:user-2-fill",
-  //   route: "#",
-  //   component: "",
-  //   subMenu :[
-  //     {
-  //       name: "Attendance",
-  //       key: "attendance",
-  //       route: "#",
-  //       component: ""
-  //     },
-  //     {
-  //       name: "Attendace Request",
-  //       key: "attendace-request",
-  //       route: "#",
-  //       component: ""
-  //     },
-  //     {
-  //       name: "Attendance Active",
-  //       key: "aatendace-active",
-  //       route: "#",
-  //       component: ""
-  //     },
-  //     {
-  //       name: "Late Come Early Out",
-  //       key: "late-come-out",
-  //       route: "#",
-  //       component: ""
-  //     },
+  {
+    type: "collapse",
+    name: "Leave",
+    key: "leave",
+    icon: "mingcute:user-2-fill",
+    component: "",
+    subMenu :[
+      {
+        name: "Leave Type",
+        key: "leave-type",
+        icon: "material-symbols:move-group",
+        route: "/leave-type",
+        component: <LeaveTypeDB/>
+      },
+      {
+        name: "Leave Assign",
+        key: "leave-assign",
+        icon: "material-symbols:assignment-ind",
+        route: "/leave-assign",
+        component: <LeaveAssDB/>
+      },
+      {
+        name: "Leave Request",
+        key: "leave-request",
+        icon: "material-symbols:hourglass-top",
+        route: "/leave-request",
+        component: <LeaveRequestDB/>
+      },
 
-  //   ]
-  // },
-  // {
-  //   type: "collapse",
-  //   name: "LEAVE",
-  //   key: "leave",
-  //   icon: "mingcute:user-2-fill",
-  //   route: "#",
-  //   component: "",
-  //   subMenu :[
-  //     {
-  //       name: "Leave Type",
-  //       key: "leave-type",
-  //       route: "#",
-  //       component: ""
-  //     },
-  //     {
-  //       name: "Leave Assign",
-  //       key: "leave-assign",
-  //       route: "#",
-  //       component: ""
-  //     },
-  //     {
-  //       name: "Leave Request",
-  //       key: "leave-request",
-  //       route: "#",
-  //       component: ""
-  //     },
-
-  //   ]
-  // },
+    ]
+  },
   // {
   //   type: "collapse",
   //   name: "OVERTIME",

@@ -31,7 +31,7 @@ const AttendaceDB = () => {
                 >
                     Home /
                 </Typography>
-                <Typography marginLeft={1} fontWeight={"bold"}> Positions</Typography>
+                <Typography marginLeft={1} fontWeight={"bold"}> Attedance </Typography>
             </Box>
             <Grid2 container spacing={2} marginTop={2}> 
                 <Grid2 size={{lg:4,md:4,sm:6,xs:6}} >
@@ -145,11 +145,11 @@ const AttendaceDB = () => {
                             </Button>
                             </Grid2>
                             <Grid2 size={4} sx={{display:"flex",justifyContent:"end"}}>
-                                <Button 
+                                {/* <Button 
                                     sx={{color:"white",bgcolor:"#1340D1"}} component={NavLink} to="/work-schedule/add"  > 
                                     <Iconify icon="material-symbols:add" width={20}/>
                                     <Typography sx={{marginLeft:1}}>ADD</Typography>
-                                </Button>
+                                </Button> */}
                             </Grid2>
                         </Grid2>
                     </Box>

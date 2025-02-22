@@ -102,7 +102,7 @@ const EnhancedTableHead = (props) => {
   }
   return(
       <TableHead>
-          <TableRow>
+          <TableRow sx={{height:55}}>
               {headCells.map((headCell) => (
                   <TableCell
                       key={headCell.id}
@@ -151,9 +151,9 @@ function EnhancedTableToolbar(props){
         }]}
       >
           <Box sx={{display:"flex",color:"white", alignItems:"center"}}>
-              <Iconify icon="material-symbols:work-history" width={40}/>
+              <Iconify icon="mdi:account-clock" width={40}/>
               <Typography sx={{flex: '1 1 100%',marginLeft:1}} variant='h6' id="tableTitle" component="div">
-                  Work Schedule
+                  Attendance
               </Typography>
           </Box>
       </Toolbar>
@@ -255,9 +255,9 @@ return (
                                   {row.overtime}
                               </TableCell>
                               <TableCell align="center">
-                                  <IconButton sx={{color:"#3FA1F2"}}>
+                                  {/* <IconButton sx={{color:"#3FA1F2"}}>
                                       <Iconify icon="material-symbols:edit" width={25}  />
-                                  </IconButton>
+                                  </IconButton> */}
                                   <IconButton sx={{color:"#f3626a"}}>
                                       <Iconify icon="material-symbols:delete" width={25}/>
                                   </IconButton>
