@@ -5,9 +5,9 @@ import { alpha } from '@mui/material'
 import Iconify from '../../../../components/iconify'
 import { Box,Paper,TableBody,TableCell,
     TableContainer,TableHead,TableRow,
-    Table,TablePagination ,TableFooter,
+    Table,TablePagination ,
     TableSortLabel,Toolbar,Typography,
-    Checkbox,IconButton,Tooltip,FormControlLabel,FormControl,Switch} from '@mui/material'
+    Checkbox,IconButton,Tooltip} from '@mui/material'
     import { visuallyHidden } from '@mui/utils';
 const createData = (id, name,deaprtment,position, branch, shift, date, time_in, time_out) =>{
     return {id,name,deaprtment,position,branch,shift,date,time_in,time_out}

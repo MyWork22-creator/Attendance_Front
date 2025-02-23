@@ -5,6 +5,7 @@ import { Box, Grid2, TextField, Typography,MenuItem ,OutlinedInput,Button,FormCo
 import { NavLink } from 'react-router'
 import KAinput from '../../../components/KAinput'
 import Iconify from '../../../components/iconify'
+import ModalView from "./ModleAdd"
 const AddType = () => {
   //handle switch limit day
   const [limitLeaveDays, setLimitLeaveDays] = useState(true);
@@ -49,6 +50,15 @@ const AddType = () => {
   ];
   
 
+    const [open, setOpen] = useState(false);
+    const [selectedReason, setSelectedReason] = useState("");
+
+    const handleOpen = (reason) => {
+      setSelectedReason(reason);
+      setOpen(true);
+    };
+
+    const handleClose = () => setOpen(false);
 
   return (
     <DashboardLayout>
@@ -406,14 +416,14 @@ const AddType = () => {
               </MenuItem>
             ))}
           </Select>
-          <Box  sx={{display:"flex",marginTop:1,alignItems:"center",justifyContent:"end"	,color:"#03A8C5",p:1}}>
+          <Box  sx={{display:"flex",marginTop:1,alignItems:"center",justifyContent:"end"	,color:"#03A8C5",p:1,cursor:"pointer"	}} onClick={() => handleOpen(open)}>
             <Iconify icon={"material-symbols:filter-alt"}/>
             <Typography sx={{marginLeft:1}}>Filter</Typography>
           </Box>
           </Grid2>
         </Grid2>
       </Box>
-      
+      <ModalView reason={selectedReason} open={open} handleClose={handleClose} />
     </Box>
   </DashboardLayout>
   )
