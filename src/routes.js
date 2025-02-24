@@ -13,6 +13,7 @@ const LateErlyDB = lazy(() => import("./pages/LateErlyDB"));
 const LeaveTypeDB = lazy(() => import("./pages/LeaveDB/LeaveTypeDB"));
 const LeaveAssDB = lazy(() => import("./pages/LeaveDB/LeaveAssDB"));
 const LeaveRequestDB = lazy(() => import("./pages/LeaveDB/LeaveReqDB"));
+const UseDB = lazy(() => import("./pages/UserDB/index"));
 const routes = [
   {
     type: "collapse",
@@ -27,8 +28,8 @@ const routes = [
     name: "Branch",
     key: "branch",
     icon: "material-symbols:location-on",
-    route: "/branch",
-    component: "",
+    // route: "/branch",
+    // component: "",
   },
   {
     type: "collapse",
@@ -187,28 +188,27 @@ const routes = [
   //     },
   //   ]
   // },
-  // {
-  //   type: "collapse",
-  //   name: "SETTINGS",
-  //   key: "setting",
-  //   icon: "mingcute:user-2-fill",
-  //   route: "#",
-  //   component: "",
-  //   subMenu :[
-  //     {
-  //       name: "User",
-  //       key: "user",
-  //       route: "#",
-  //       component: ""
-  //     },
-  //     {
-  //       name: "Roll",
-  //       key: "roll",
-  //       route: "#",
-  //       component: ""
-  //     },
-  //   ]
-  // },
+  {
+    type: "collapse",
+    name: "Settings",
+    key: "setting",
+    icon: "material-symbols:settings",
+    subMenu :[
+      {
+        name: "User",
+        key: "use",
+        icon: "mdi:user",
+        route: "/use",
+        component: <UseDB/>,
+      },
+      {
+        name: "Roll",
+        key: "roll",
+        // route: "#",
+        // component: ""
+      },
+    ]
+  },
   // {
   //   type: "collapse",
   //   name: "SETTINGS",

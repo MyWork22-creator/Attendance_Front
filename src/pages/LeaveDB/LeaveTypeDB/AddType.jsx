@@ -80,12 +80,12 @@ const AddType = () => {
         <Grid2 size={{lg:6,md:6,sm:6,xs:12}} sx={{display:"flex",justifyContent:{lg:"end",md:"end",sm:"end",xs:"start"}}}>
           <Box sx={{marginTop:2,marginBottom:2,px:1}}>
             <Button 
-              sx={{color:"#1340D1",border:"1px solid #1340D1"}} component={NavLink} to="/employee-list"  > 
+              sx={{color:"#1340D1",border:"1px solid #1340D1"}} component={NavLink} to="/leave-type"  > 
               <Iconify icon="material-symbols:add" width={20}/>
               <Typography sx={{marginLeft:1}}>ADD</Typography>
               </Button>
             <Button 
-              sx={{color:"#f3626a",border:"1px solid #f3626a",marginLeft:2}} component={NavLink} to="/employee-list"  > 
+              sx={{color:"#f3626a",border:"1px solid #f3626a",marginLeft:2}} component={NavLink} to="/leave-type"  > 
               <Iconify icon="material-symbols:cancel" width={20}/>
               <Typography sx={{marginLeft:1}}>Clear</Typography>
             </Button>

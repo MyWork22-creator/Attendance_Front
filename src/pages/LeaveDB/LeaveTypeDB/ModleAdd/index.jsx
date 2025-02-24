@@ -142,9 +142,10 @@ function EnhancedTableToolbar(props) {
         </Box>
       )}
       {numSelected > 0 ? (
-        <Tooltip title="Delete">
-          <IconButton>
-            <Iconify icon="material-symbols:delete" />
+        <Tooltip title="Add">
+          <IconButton sx={{color:"#1340D1"}} >
+            <Iconify icon="material-symbols:add" width={20}/>
+            <Typography sx={{marginLeft:1}}>Assign</Typography>
           </IconButton>
         </Tooltip>
       ) : (
@@ -251,6 +252,38 @@ const ModleAdd = ({open,handleClose,name}) => {
                     sx={{ fontSize: "15px", fontWeight: "bold" }}
                   >
                     Branch<span className=" text-red-900 , ml-2 ">*</span>
+                  </Typography>
+                  <TextField
+                    select
+                    sx={KAinput.filter}
+                    
+                  >
+                    <MenuItem value="All">All</MenuItem>
+                    <MenuItem value="Branch1">Branch1</MenuItem>
+                  </TextField>
+                </Grid2>
+                <Grid2 size={4}>
+                  <Typography
+                    variant="h6"
+                    sx={{ fontSize: "15px", fontWeight: "bold" }}
+                  >
+                    Department<span className=" text-red-900 , ml-2 ">*</span>
+                  </Typography>
+                  <TextField
+                    select
+                    sx={KAinput.filter}
+                    
+                  >
+                    <MenuItem value="All">All</MenuItem>
+                    <MenuItem value="Branch1">Branch1</MenuItem>
+                  </TextField>
+                </Grid2>
+                <Grid2 size={4}>
+                  <Typography
+                    variant="h6"
+                    sx={{ fontSize: "15px", fontWeight: "bold" }}
+                  >
+                    Position<span className=" text-red-900 , ml-2 ">*</span>
                   </Typography>
                   <TextField
                     select
