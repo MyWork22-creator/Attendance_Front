@@ -19,7 +19,6 @@ function App() {
     miniSidenav,
     direction,
     layout,
-    openConfigurator,
     sidenavColor,
   } = controller;
   const [onMouseEnter, setOnMouseEnter] = useState(false);

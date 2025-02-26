@@ -24,8 +24,9 @@ function Breadcrumb() {
       "/late-early-out": "Late Early Out",
       "/leave-type": "Leave Type",
       "/leave-type/add": "Leave Type Add",
-      "/settings": "Settings - My App",
-      "/profile": "User Profile - My App",
+      "/settings": "Settings",
+      "/use": "User",
+      "/use/add": "User Add",
     };
 
     // Set the document title dynamically
